@@ -9,22 +9,32 @@
     <link rel="canonical" href="https://shannonkenglish.com/" />
     <meta name="robots" content="index,follow" />
 
-    <link rel="icon" href="./assets/img/global/website-icon.png" sizes="any" />
+    <link rel="icon" href="/assets/img/global/website-icon.png" sizes="any" />
 
     <meta property="og:title" content="Shannon K English" />
     <meta property="og:description" content="Shannon K English Author Website" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://shannonkenglish.com/" />
-    <meta property="og:image" content="./assets/img/global/author-photo-blue.webp" />
+    <meta property="og:image" content="/assets/img/global/author-photo-blue.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@shannonkenglish" />
     <meta name="twitter:title" content="Shannon K English" />
     <meta name="twitter:description" content="Shannon K English Authour Website" />
-    <meta name="twitter:image" content="./assets/img/global/author-photo-blue.webp" />
+    <meta name="twitter:image" content="/assets/img/global/author-photo-blue.webp" />
 
-    <link rel="stylesheet" href="./assets/css/styles.css">
-    <script defer src="./assets/js/navbar.js"></script>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="stylesheet" href="/assets/css/navbar.css">
+    <script defer src="/assets/js/navbar.js"></script>
 
+    <!-- MailerLite Universal -->
+    <script>
+        (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+        .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+        n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+        (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+        ml('account', '2829609');
+    </script>
+    <!-- End MailerLite Universal -->
   </head>
   <body>
     <header id="navbar">
@@ -37,24 +47,29 @@
         <div id="navbar-menu" class="navbar-menu" aria-labelledby="navbar-toggle">
           <ul id="navbar-menu-links" class="navbar-menu-links">
           <li class="navbar-item">
-            <button type="button" class="header-button" onClick="globalThis.scrollTo({ top: 0, left: 0, behavior: 'smooth' });">
-              Back to top
-            </button>
+            <a href="/" class="navbar-button">
+              Home
+            </a>
           </li>
           <li class="navbar-item">
-            <button type="button" class="header-button" onClick="document.getElementById('author-bio').scrollIntoView({ behavior: 'smooth'});">
+            <a href="/#author-bio" class="navbar-button">
               About
-            </button>
+            </a>
           </li>
           <li class="navbar-item">
-            <button type="button" class="header-button" onClick="document.getElementById('books-table-section').scrollIntoView({ behavior: 'smooth'});">
+            <a href="/#books-table-section" class="navbar-button">
               Books
-            </button>
+            </a>
           </li>
           <li class="navbar-item">
-            <button type="button" class="header-button" onClick="document.getElementById('social-media-section').scrollIntoView({ behavior: 'smooth'});">
+            <a href="/blogs/" class="navbar-button">
+              Blog
+            </a>
+          </li>
+          <li class="navbar-item">
+            <a href="/#social-media-section" class="navbar-button">
               Follow Me
-            </button>
+            </a>
           </li>
           <li id="navbar-social-media-links" class="navbar-item" aria-label="Social Media Links">
             <a rel="noopener nofollow" target="_blank" href="https://www.instagram.com/skengli/" class="social-link-anchor">
@@ -98,7 +113,7 @@
 
     <section class="author-bio" id="author-bio">
       <div class="author-image-div">
-        <img class="author-image" src="./assets/img/global/author-photo-blue.webp" alt="Author Photo of Shannon K English" />
+        <img class="author-image" src="/assets/img/global/author-photo-blue.webp" alt="Author Photo of Shannon K English" />
       </div>
       <div class="author-bio-text">
         <h1 id="author-bio-subheader">MEET SHANNON</h1>
@@ -117,7 +132,7 @@
 
     <section class="new-release-section" id=new-release-section">
       <div class="new-release-image-div">
-        <img class="new-release-image" src="./assets/img/new-release/endless-blue-beneath.webp" alt="Image of book cover for Endless Blue Beneath by Shannon K English" />
+        <img class="new-release-image" src="/assets/img/new-release/endless-blue-beneath.webp" alt="Image of book cover for Endless Blue Beneath by Shannon K English" />
       </div>
       <div class="new-release-text">
         <h1 id="new-release-subheader">DAUGHTERS OF ATLANTEA</h1>
@@ -176,7 +191,7 @@
         </div>
       </div>
       <div class="new-release-image-div">
-        <img class="new-release-image" src="./assets/img/new-release/endless-blue-beneath.webp" alt="Image of book cover for Endless Blue Beneath by Shannon K English" />
+        <img class="new-release-image" src="/assets/img/new-release/endless-blue-beneath.webp" alt="Image of book cover for Endless Blue Beneath by Shannon K English" />
       </div>
     </section>
 
@@ -185,7 +200,7 @@
         <div class="book-item">
           <div class="book-image-div">
             <a rel="noopener nofollow" target="_blank" href="https://www.tinyghostpress.com/lightyears-between-us">
-              <img class="book-cover-image" src="./assets/img/books/LBU-cover.png" alt="The Lightyears Between Us Book Cover" />
+              <img class="book-cover-image" src="/assets/img/books/LBU-cover.png" alt="The Lightyears Between Us Book Cover" />
             </a>
           </div>
           <div class="book-description-div">
@@ -213,7 +228,7 @@
         <div class="book-item">
           <div class="book-image-div">
             <a rel="noopener nofollow" target="_blank" href="https://amzn.eu/d/8pkqS1k">
-              <img class="book-cover-image" src="./assets/img/books/CTL-cover.png" alt="Clearance To Land Book Cover" />
+              <img class="book-cover-image" src="/assets/img/books/CTL-cover.png" alt="Clearance To Land Book Cover" />
             </a>
           </div>
           <div class="book-description-div">
@@ -241,7 +256,7 @@
         <div class="book-item">
           <div class="book-image-div">
             <a rel="noopener nofollow" target="_blank" href="https://www.hachettebookgroup.com/titles/shannon-english/endless-blue-beneath/9780316592574/" class="book-link-urls">
-              <img id="EBB-cover-image" class="book-cover-image" src="./assets/img/books/EBB-cover.jpg" alt="Endless Blue Beneath Book Cover" />
+              <img id="EBB-cover-image" class="book-cover-image" src="/assets/img/books/EBB-cover.jpg" alt="Endless Blue Beneath Book Cover" />
             </a>
           </div>
           <div class="book-description-div">
@@ -265,7 +280,7 @@
         </div>
         <div class="book-item">
           <div class="book-image-div">
-            <img class="book-cover-image" src="./assets/img/books/BSA-cover-placeholder.png" alt="Blue Skies Above Book Cover Draft" />
+            <img class="book-cover-image" src="/assets/img/books/BSA-cover-placeholder.png" alt="Blue Skies Above Book Cover Draft" />
           </div>
           <div class="book-description-div">
             <h1 class="book-title">
@@ -289,6 +304,7 @@
       <h2>
         Follow me
       </h2>
+      <div class="ml-embedded" data-form="BBfEKM"></div>
       <p>
         You can also find me on these social media platforms:
       </p>
