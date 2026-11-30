@@ -13,8 +13,6 @@
   
   --header-height-margin: 6em;
   --book-item-background-color: #022524;
-
-  --box-link-url-color: white;
 }
 
 html {
@@ -297,8 +295,8 @@ h1 {
   }
 }
 
-.book-link-urls {
-  color: var(--box-link-url-color);
+.white-link {
+  color: white;
 }
 
 .social-media-section {

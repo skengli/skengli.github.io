@@ -4,6 +4,8 @@
 
   --blog-archive-post-link-bg-color: #023a3e;
   --blog-archive-post-link-text-color: hsl(0, 0%, 100%);
+
+  --blog-post-margin-bg-color: #022528;
 }
 
 .blog-archive-title {
@@ -20,9 +22,25 @@
   display: grid;
   grid-template-columns: 1fr 2fr;
 }
+@media (max-width: 780px) {
+  .blog-posts-main-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.blog-posts-table-div{
+    margin: 1em;
+}
+
+.blog-posts-table-div p{
+  text-align: left;
+  font-size: 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
 
 .blog-posts-table {
-  margin: 0 auto;
+  margin: 0;
 }
 
 .blog-posts-table-item {
@@ -31,15 +49,12 @@
 
 .blog-archive-post-link {
   font-family: Georgia, 'Times New Roman', Times, serif;
-  border-radius: 8px;
-  border: 3px solid transparent;
-  font-size: 1em;
+  font-size: 20px;
   font-weight: normal;
   color: var(--blog-post-link-text-color);
   cursor: pointer;
   transition: border-color 0.25s;
-  margin: 0.3em;
-  padding: 0.5em;
+  margin: 0.3em 0;
   text-decoration: none;
 }
 .blog-archive-post-link:hover {
@@ -76,4 +91,32 @@
 .blog-post-link:visited, 
 .blog-post-link:link {
   font-weight: bold;
+}
+
+.blog-post-container{
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+}
+
+.blog-post-container-margin{
+  background-color: var(--blog-post-margin-bg-color);
+  margin: 0 1em;
+}
+
+.blog-post-title{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center;
+}
+
+.blog-post-text {
+  margin: 2em 12%;
+  justify-self: center;
+  font-size: 15px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center;
+}
+@media (max-width: 780px) {
+  .blog-post-text {
+    margin: 2em;
+  }
 }
