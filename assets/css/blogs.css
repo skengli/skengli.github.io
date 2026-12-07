@@ -45,6 +45,7 @@
 
 .blog-posts-table-item {
   margin: 1.2em;
+  text-align: left;
 }
 
 .blog-archive-post-link {
@@ -119,4 +120,8 @@
   .blog-post-text {
     margin: 2em;
   }
+}
+
+.prose {
+  text-align: left;
 }
